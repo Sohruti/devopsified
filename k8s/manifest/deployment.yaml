@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
       - name: go-web-app
-        image: crazyshruti/go-web-app:v1
+        image: crazyshruti/go-web-app:latest
         ports:
         - containerPort: 8080

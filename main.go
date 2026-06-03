@@ -28,10 +28,6 @@ func contactPage(w http.ResponseWriter, r *http.Request) {
 func main() {
 
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		if r.URL.Path != "/" {
-			http.NotFound(w, r)
-			return
-		}
 		http.Redirect(w, r, "/home", http.StatusMovedPermanently)
 	})
 	http.HandleFunc("/home", homePage)

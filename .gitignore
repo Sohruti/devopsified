@@ -21,5 +21,6 @@
 go.work
 go.work.sum
 
-# Compiled binary
+# Compiled binaries
+main
 go-web-app
